@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Primary sitemap
+Sitemap: https://4loines.com/sitemap.xml
+
