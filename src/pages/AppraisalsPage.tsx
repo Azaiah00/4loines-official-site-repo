@@ -60,6 +60,11 @@ const AppraisalsPage = () => {
       description: 'Comprehensive appraisals for estate planning, probate proceedings, and tax purposes.',
     },
     {
+      icon: FileText,
+      title: 'Dwelling Measurement & Sketch',
+      description: 'Precise square footage measurements and professional sketches to support listings, appraisals, and disputes.',
+    },
+    {
       icon: Scale,
       title: 'Divorce Settlements',
       description: 'Fair, unbiased property valuations to facilitate equitable distribution of assets.',
