@@ -182,7 +182,9 @@ const AppraisalsPage = () => {
                   key={service.title}
                   variants={fadeUpVariants}
                   transition={{ delay: index * 0.1 }}
-                  className="bg-sand rounded-2xl p-6 lg:p-8 shadow-soft hover:shadow-card transition-all duration-300"
+                  className={`bg-sand rounded-2xl p-6 lg:p-8 shadow-soft hover:shadow-card transition-all duration-300 ${
+                    index === appraisalServices.length - 1 ? 'lg:col-start-2' : ''
+                  }`}
                 >
                   <div className="w-12 h-12 rounded-full bg-gold/20 flex items-center justify-center mb-5">
                     <service.icon className="w-6 h-6 text-primary" />
