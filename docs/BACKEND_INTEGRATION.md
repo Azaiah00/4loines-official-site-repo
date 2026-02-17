@@ -57,7 +57,7 @@ export const sendEmail = async (formData: {
         service_type: formData.serviceType,
         property_address: formData.propertyAddress,
         message: formData.message,
-        to_email: 'stephanie@4loines.com',
+        to_email: '4LoinesREServices@gmail.com',
       },
       EMAILJS_PUBLIC_KEY
     );
@@ -206,7 +206,7 @@ Frontend (React)
 - Configure email template
 - Integrate into ContactPage
 - Test form submission
-- **Result:** Form works immediately, emails sent to stephanie@4loines.com
+- **Result:** Form works immediately, emails sent to 4LoinesREServices@gmail.com
 
 ### Phase 2: Production Ready (After Testing - 2-4 hours)
 **Upgrade to Formspree or Custom Backend**
@@ -286,7 +286,7 @@ export const sendContactEmail = async (formData: ContactFormData): Promise<{ suc
       service_type: formData.serviceType,
       property_address: formData.propertyAddress || 'Not provided',
       message: formData.message,
-      to_email: 'stephanie@4loines.com',
+      to_email: '4LoinesREServices@gmail.com',
     };
 
     const response = await emailjs.send(
@@ -475,7 +475,7 @@ This email was sent from the 4Loines Real Estate website contact form.
 ## Questions for Client
 
 1. **Email Preference:** What email address should receive form submissions?
-   - Primary: stephanie@4loines.com
+   - Primary: 4LoinesREServices@gmail.com
    - Any other addresses?
 
 2. **Email Format:** Do you want a specific email format/template?

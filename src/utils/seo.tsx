@@ -112,7 +112,7 @@ export const generateLocalBusinessSchema = () => {
     description: 'Boutique real estate services paired with certified appraisal expertise',
     url: BASE_URL,
     telephone: '757-751-5571',
-    email: 'stephanie@4loines.com',
+    email: '4LoinesREServices@gmail.com',
     address: {
       '@type': 'PostalAddress',
       addressRegion: 'Virginia & North Carolina',
@@ -148,7 +148,7 @@ export const generatePersonSchema = () => {
       '@type': 'Organization',
       name: '4Loines Real Estate Services',
     },
-    email: 'stephanie@4loines.com',
+    email: '4LoinesREServices@gmail.com',
     telephone: '757-751-5571',
     knowsAbout: [
       'Real Estate',

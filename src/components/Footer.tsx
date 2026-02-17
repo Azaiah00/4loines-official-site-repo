@@ -28,9 +28,11 @@ const Footer = () => {
           {/* Company Info */}
           <div className="lg:col-span-1">
             <Link to="/" className="inline-block mb-6">
-              <span className="font-serif text-3xl font-semibold text-cream">
-                4Loines
-              </span>
+              <img
+                src="/images/4loines-logo.png"
+                alt="4Loines Real Estate logo"
+                className="h-12 sm:h-16 w-auto"
+              />
             </Link>
             <p className="text-cream/70 text-sm leading-relaxed mb-6">
               Boutique real estate services paired with certified appraisal 
@@ -101,11 +103,11 @@ const Footer = () => {
                 <span className="text-sm">757.751.5571</span>
               </a>
               <a
-                href="mailto:stephanie@4loines.com"
+                href="mailto:4LoinesREServices@gmail.com"
                 className="flex items-center gap-3 text-cream/70 hover:text-gold transition-colors"
               >
                 <Mail className="w-5 h-5 text-gold" />
-                <span className="text-sm">stephanie@4loines.com</span>
+                <span className="text-sm">4LoinesREServices@gmail.com</span>
               </a>
               <div className="flex items-start gap-3 text-cream/70">
                 <MapPin className="w-5 h-5 text-gold flex-shrink-0 mt-0.5" />

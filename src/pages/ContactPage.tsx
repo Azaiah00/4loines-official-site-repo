@@ -76,8 +76,8 @@ const ContactPage = () => {
     {
       icon: Mail,
       label: 'Email',
-      value: 'stephanie@4loines.com',
-      href: 'mailto:stephanie@4loines.com',
+      value: '4LoinesREServices@gmail.com',
+      href: 'mailto:4LoinesREServices@gmail.com',
     },
     {
       icon: MapPin,
@@ -355,7 +355,7 @@ const ContactPage = () => {
                 <span className="font-medium text-ink">Schedule a Call</span>
               </a>
               <a
-                href="mailto:stephanie@4loines.com?subject=Appraisal%20Request"
+                href="mailto:4LoinesREServices@gmail.com?subject=Appraisal%20Request"
                 className="flex items-center justify-center gap-3 bg-cream rounded-2xl p-6 shadow-soft hover:shadow-card transition-all duration-300"
               >
                 <FileText className="w-6 h-6 text-primary" />
